@@ -6,6 +6,11 @@
 
 ![许可证](https://img.shields.io/badge/license-MIT-263146?style=flat-square)
 
+> ## ⚠️ 本项目已停止更新
+> 自 2026-12-27 起，本 fork 不再维护、不再更新，下方内容仅作历史存档保留。
+> 如需继续使用类似能力，**建议改用 magpie 项目** → https://github.com/yetone/magpie
+> （跨 macOS/Windows/Linux，聚合你已付费的各类订阅并统一本地网关，供任意 Agent 使用）
+
 ---
 
 ## 关于这个 fork
